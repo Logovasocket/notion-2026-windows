@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Notion 2026 logo" width="96"></p>
 <h1 align="center">Notion 2026</h1>
 <p align="center">Desktop workspace for Windows that keeps notes, wikis, databases and projects in one window, with an offline cache and Notion AI</p>
+<p align="center"><b>Notion 2026 4.24.0 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-4.24.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_notion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -17,33 +20,34 @@ Inside it is the same editor the web version shows. Text pages, nested pages, da
 
 ## Screenshots
 
-![Notion AI panel open in the desktop app with a prompt box, source list and suggested questions](screenshots/notion_ai_panel.png)
+![Notion AI panel open in the desktop app with a prompt box, source list and suggested questions](screenshots/notion-2026-1.png)
 
-![Notion database shown as a board view with Sprint columns and cards](screenshots/notion_board_view.png)
+![Notion database shown as a board view with Sprint columns and cards](screenshots/notion-2026-2.png)
 
 <p align="center">
   <a href="https://software-expert.cc/download_notion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Pages and nested pages:** Every page is a block canvas, and pages nest under each other to any depth, which makes a wiki or a handbook without a separate tool.
-
 - **Databases with several views:** One database can be shown as a table, board, calendar, timeline or gallery, with properties, filters, sorts and formulas shared across views.
-
 - **Board and calendar planning:** Tasks move between columns on a board view or by date in a calendar, and the same records show up in both places.
-
 - **Notion AI panel:** The AI panel answers from the workspace, runs web search, and connects to Slack, GitHub and Google Drive for context; it can also draft and summarize inside a page.
-
 - **Quick capture and tray icon:** A global keyboard shortcut drops anything typed into the Inbox database without switching to the main window, and the app stays in the notification area.
-
 - **Offline cache:** Recently opened pages stay readable without a connection and edits sync when the network returns.
-
 - **Templates and import:** The template gallery covers to-do lists, roadmaps, meeting notes and habits, and content can be imported from Markdown, CSV, HTML and Evernote.
-
 - **Sharing and permissions:** Pages can be shared with guests, published to the web, or kept private per workspace member, with group permissions on workspace plans.
 
-## How it works
+## What's new in 4.24.0
+
+- **Pages and nested pages**
+- **Databases with several views**
+- **Board and calendar planning**
+- **Notion AI panel**
+
+## How to install
 
 1. Press the download button on this page and save the Notion installer for Windows from the landing page, or pick the Microsoft Store package.
 2. Run the installer and sign in to your workspace. Without an account the app stays on the welcome screen, since pages live in a workspace.
@@ -114,6 +118,14 @@ Export from the old tool as Markdown or CSV and import it into Notion, or use th
 
 </details>
 
+<details>
+<summary>Where can I download Notion 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Notion 2026 4.24.0 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: notion 2026 free download, notion 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -121,6 +133,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_notion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
