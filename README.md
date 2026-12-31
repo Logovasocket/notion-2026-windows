@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_notion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_notion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Notion 2026 is the Windows desktop build of Notion, the workspace app from Notion Labs. Version 4.24.0 is the current client, installed either from notion.com or from the Microsoft Store as an MSIX package. Pages are cached on disk and synced to the workspace, so the window opens without a browser tab and a page you opened before still loads when the connection drops.
@@ -25,7 +25,7 @@ Inside it is the same editor the web version shows. Text pages, nested pages, da
 ![Notion database shown as a board view with Sprint columns and cards](screenshots/notion-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_notion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_notion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -131,7 +131,7 @@ Use the download button on this page — it opens the Notion 2026 4.24.0 offline
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_notion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_notion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
